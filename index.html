@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Perfect Smile Vorschau</title>
-<meta name="description" content="Vorschau des Labormanagement-Systems Perfect Smile mit erfundenen Daten">
+<title>Perfekt Smile Vorschau</title>
+<meta name="description" content="Vorschau des Labormanagement-Systems Perfekt Smile mit erfundenen Daten">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#075985">
 <meta name="color-scheme" content="light dark">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Perfect Smile">
+<meta name="apple-mobile-web-app-title" content="Perfekt Smile">
 <meta name="format-detection" content="telephone=no">
 <link rel="icon" type="image/png" href="icons/favicon-64.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="index.webmanifest">
 <style>
-/* Perfect Smile · Vorschau-Apps
+/* Perfekt Smile · Vorschau-Apps
    Layout: eine App-Schale je Gerät (Handy: Kopf, Inhalt, Tableiste; iPad: Kopf, Inhalt; Display: Vollbild-Raster).
    Farben folgen der echten Anwendung (sky-800 als Akzent, kühle Schiefer-Neutraltöne), Schrift ist die Systemschrift
    des Geräts (SF Pro auf iPhone/iPad, Roboto auf Android), damit es sich wie eine native App anfühlt und offline läuft.
@@ -1995,7 +1995,7 @@ textarea.eingabe {
 <body>
 <div id="app"></div><div id="ebene" hidden></div><div id="meldungen" aria-live="polite"></div>
 <script>
-/* Perfect Smile · Vorschau – gemeinsamer Kern: Format (SYS-06), Zustand, Navigation, Blätter, Meldungen. */
+/* Perfekt Smile · Vorschau – gemeinsamer Kern: Format (SYS-06), Zustand, Navigation, Blätter, Meldungen. */
 (function () {
   "use strict";
   const PS = (window.PS = window.PS || {});
@@ -2631,7 +2631,7 @@ textarea.eingabe {
   };
 })();
 
-/* Perfect Smile · Vorschau – erfundene Daten (DS-15). Namen, Leistungen und Preise folgen dem Seed der echten
+/* Perfekt Smile · Vorschau – erfundene Daten (DS-15). Namen, Leistungen und Preise folgen dem Seed der echten
    Anwendung (src/server/seed); Termine liegen relativ zum heutigen Tag, damit die Vorschau an jedem Tag stimmt.
    Telefonnummern stammen aus dem Block, den die Bundesnetzagentur für Film und Fernsehen freihält (030 23125 …). */
 (function () {
@@ -3303,7 +3303,7 @@ textarea.eingabe {
   };
 })();
 
-/* Perfect Smile · Vorschau – Handy: Fahrer (KAL-08, STA-07) und Inhaber (DSH-01/02/04, AUF, RE). */
+/* Perfekt Smile · Vorschau – Handy: Fahrer (KAL-08, STA-07) und Inhaber (DSH-01/02/04, AUF, RE). */
 (function () {
   "use strict";
   const PS = window.PS;
@@ -3311,8 +3311,8 @@ textarea.eingabe {
   const I = PS.icon;
 
   const KONTEN = {
-    fahrer: { email: "fritz.testfahrer@perfect-smile.invalid", kuerzel: "FT" },
-    inhaber: { email: "ines.testinhaber@perfect-smile.invalid", kuerzel: "IT" },
+    fahrer: { email: "fritz.testfahrer@perfekt-smile.invalid", kuerzel: "FT" },
+    inhaber: { email: "ines.testinhaber@perfekt-smile.invalid", kuerzel: "IT" },
   };
   const h = () => PS.z.handy;
   const ich = () => (h().rolle === "fahrer" ? "FT" : "IT");
@@ -3369,9 +3369,9 @@ textarea.eingabe {
   // ---------- Anmeldung (SYS-01) ----------
   function anmelden() {
     return `<div class="anmeldung">
-      <div class="marke">${PS.logoZeichen()}<div><h1>Perfect Smile</h1><p class="leise">Labormanagement</p></div><span class="demo-band">Vorschau · erfundene Daten</span></div>
+      <div class="marke">${PS.logoZeichen()}<div><h1>Perfekt Smile</h1><p class="leise">Labormanagement</p></div><span class="demo-band">Vorschau · erfundene Daten</span></div>
       <form class="karte innen" data-senden="anmelden" novalidate>
-        <div class="feld"><label for="email">E-Mail-Adresse</label><input class="eingabe" id="email" name="email" type="email" autocomplete="username" inputmode="email" value="${e(h().email || "")}" placeholder="name@perfect-smile.de"></div>
+        <div class="feld"><label for="email">E-Mail-Adresse</label><input class="eingabe" id="email" name="email" type="email" autocomplete="username" inputmode="email" value="${e(h().email || "")}" placeholder="name@perfekt-smile.de"></div>
         <div class="feld"><label for="pw">Passwort</label><input class="eingabe" id="pw" name="pw" type="password" autocomplete="current-password" placeholder="mindestens 12 Zeichen"></div>
         ${h().fehler ? `<p class="fehler" role="alert">${e(h().fehler)}</p>` : ""}
         <button class="knopf gross voll" type="submit">Anmelden</button>
@@ -4286,7 +4286,7 @@ textarea.eingabe {
   };
 })();
 
-/* Perfect Smile · Vorschau – iPad am Laborarbeitsplatz (LST-01 bis LST-12, AUF-06). */
+/* Perfekt Smile · Vorschau – iPad am Laborarbeitsplatz (LST-01 bis LST-12, AUF-06). */
 (function () {
   "use strict";
   const PS = window.PS;
@@ -4339,7 +4339,7 @@ textarea.eingabe {
   function anmeldung() {
     const gesperrt = ip().gesperrt;
     const techs = Object.values(PS.z.mitarbeiter).filter((m) => m.rollen.includes("techniker"));
-    const kopf = `<header class="kopf">${PS.logoZeichen()}<h1>Perfect Smile<span class="unter">Labor-iPad · Arbeitsplatz 2</span></h1>
+    const kopf = `<header class="kopf">${PS.logoZeichen()}<h1>Perfekt Smile<span class="unter">Labor-iPad · Arbeitsplatz 2</span></h1>
       <span class="pille z-bezahlt">Gerät freigegeben</span><button class="icon-knopf" data-a="vorfuehren" aria-label="Vorführen">${I("vorfuehren")}</button></header>`;
     if (!ip().wahl) {
       return `<div class="schale ipad">${kopf}<main class="inhalt">
@@ -5191,7 +5191,7 @@ textarea.eingabe {
   };
 })();
 
-/* Perfect Smile · Vorschau – Labor-Display (KAL-01 bis KAL-03, DS-07: nie Patientenname oder -kürzel). */
+/* Perfekt Smile · Vorschau – Labor-Display (KAL-01 bis KAL-03, DS-07: nie Patientenname oder -kürzel). */
 (function () {
   "use strict";
   const PS = window.PS;
@@ -5306,7 +5306,7 @@ textarea.eingabe {
   });
 })();
 
-/* Perfect Smile · Vorschau – Übersicht: welches Gerät zeigen? */
+/* Perfekt Smile · Vorschau – Übersicht: welches Gerät zeigen? */
 (function () {
   "use strict";
   const PS = window.PS;
@@ -5319,7 +5319,7 @@ textarea.eingabe {
   PS.module.start = {
     render() {
       return `<div class="start"><div class="start-innen">
-        <header class="zeile" style="justify-content:space-between;flex-wrap:wrap;gap:12px"><span class="logo" style="font-size:1.375rem">${PS.logoZeichen()} Perfect Smile</span><span class="demo-band">Vorschau · erfundene Daten</span></header>
+        <header class="zeile" style="justify-content:space-between;flex-wrap:wrap;gap:12px"><span class="logo" style="font-size:1.375rem">${PS.logoZeichen()} Perfekt Smile</span><span class="demo-band">Vorschau · erfundene Daten</span></header>
         <div class="abstand-8" style="gap:12px"><h1>Das neue Labor-System auf Handy, iPad und Labor-Display</h1>
           <p class="lead">Antippen und ausprobieren. Alles läuft direkt auf dem Gerät, auch ohne Internet. Alle Praxen, Personen und Aufträge sind erfunden.</p></div>
         <div class="geraete">
@@ -5335,7 +5335,7 @@ textarea.eingabe {
         </div>
         <section class="installieren">
           <div class="karte innen"><h2 style="font-size:1.125rem">Wie eine App auf dem Home-Bildschirm</h2><p>Die echte Anwendung ist eine Web-App: einmal im Browser öffnen, „Zum Home-Bildschirm“ wählen, fertig. Kein App Store, keine Updates von Hand.</p>
-            ${PS.istInstalliert() ? `<p class="fett" style="color:var(--gruen)">${I("check").replace("<svg", '<svg style="width:20px;height:20px;vertical-align:-4px"')} Läuft gerade als installierte App.</p>` : `<div class="umbruch"><button class="knopf weich" data-a="installieren">${I("teilen")} So geht’s</button>${PS.MIT_SW && /Android/i.test(navigator.userAgent) ? `<a class="knopf zweit" href="PerfectSmile-Vorschau.apk" download>${I("runter")} Android-App (APK)</a>` : ""}</div>`}</div>
+            ${PS.istInstalliert() ? `<p class="fett" style="color:var(--gruen)">${I("check").replace("<svg", '<svg style="width:20px;height:20px;vertical-align:-4px"')} Läuft gerade als installierte App.</p>` : `<div class="umbruch"><button class="knopf weich" data-a="installieren">${I("teilen")} So geht’s</button>${PS.MIT_SW && /Android/i.test(navigator.userAgent) ? `<a class="knopf zweit" href="PerfektSmile-Vorschau.apk" download>${I("runter")} Android-App (APK)</a>` : ""}</div>`}</div>
           <div class="karte innen"><h2 style="font-size:1.125rem">Datenschutz eingebaut</h2><p>Patientennamen sind verschlüsselt und erscheinen nie auf dem Display, in Adressen oder Fehlermeldungen. Jede Rolle sieht nur, was sie braucht. Hosting in Deutschland oder der EU.</p></div>
         </section>
         <p class="leise klein">Vorschau-Stand ${PS.datum(PS.heute())}. Die Vorschau zeigt die Abläufe der echten Anwendung mit Beispieldaten; Eingaben bleiben nur auf diesem Gerät.</p>
@@ -5344,7 +5344,7 @@ textarea.eingabe {
   };
 })();
 
-PS.MIT_SW = true; PS.STAND = "2026-11-18";
+PS.MIT_SW = true; PS.STAND = "2026-12-22";
 PS.starte(null);
 </script>
 </body>

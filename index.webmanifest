@@ -1,8 +1,8 @@
 {
   "id": "./index.html",
-  "name": "Perfect Smile Vorschau",
-  "short_name": "Perfect Smile",
-  "description": "Vorschau des Labormanagement-Systems Perfect Smile (erfundene Daten)",
+  "name": "Perfekt Smile Vorschau",
+  "short_name": "Perfekt Smile",
+  "description": "Vorschau des Labormanagement-Systems Perfekt Smile (erfundene Daten)",
   "lang": "de",
   "start_url": "./index.html",
   "scope": "./",

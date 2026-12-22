@@ -1,8 +1,8 @@
 {
   "id": "./display.html",
-  "name": "Perfect Smile Display",
+  "name": "Perfekt Smile Display",
   "short_name": "PS Display",
-  "description": "Vorschau des Labormanagement-Systems Perfect Smile (erfundene Daten)",
+  "description": "Vorschau des Labormanagement-Systems Perfekt Smile (erfundene Daten)",
   "lang": "de",
   "start_url": "./display.html",
   "scope": "./",

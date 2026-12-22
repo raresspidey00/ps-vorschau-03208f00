@@ -1,8 +1,8 @@
 {
   "id": "./handy.html",
-  "name": "Perfect Smile Handy",
-  "short_name": "Perfect Smile",
-  "description": "Vorschau des Labormanagement-Systems Perfect Smile (erfundene Daten)",
+  "name": "Perfekt Smile Handy",
+  "short_name": "Perfekt Smile",
+  "description": "Vorschau des Labormanagement-Systems Perfekt Smile (erfundene Daten)",
   "lang": "de",
   "start_url": "./handy.html",
   "scope": "./",
